@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Full brief",
+    "expected": "3 of 3 included",
+    "input": {
+      "budget": 16,
+      "notes": [
+        [
+          "Mission",
+          "Resume",
+          "current"
+        ],
+        [
+          "Owner",
+          "🐻",
+          "current"
+        ],
+        [
+          "Source",
+          "R42",
+          "current"
+        ]
+      ]
+    }
+  },
+  {
+    "title": "One byte short",
+    "expected": "2 of 3 included",
+    "input": {
+      "budget": 15,
+      "notes": [
+        [
+          "Mission",
+          "Resume",
+          "current"
+        ],
+        [
+          "Owner",
+          "🐻",
+          "current"
+        ],
+        [
+          "Source",
+          "R42",
+          "current"
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Skip ahead",
+    "expected": "2 of 3 included",
+    "input": {
+      "budget": 11,
+      "notes": [
+        [
+          "Mission",
+          "Resume",
+          "current"
+        ],
+        [
+          "Owner",
+          "🐻",
+          "current"
+        ],
+        [
+          "Source",
+          "R42",
+          "current"
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Stale revision",
+    "expected": "2 of 3 included",
+    "input": {
+      "budget": 16,
+      "notes": [
+        [
+          "Mission",
+          "Resume",
+          "current"
+        ],
+        [
+          "Owner",
+          "🐻",
+          "current"
+        ],
+        [
+          "Source",
+          "R42",
+          "stale"
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Unreadable",
+    "expected": "1 of 3 included",
+    "input": {
+      "budget": 16,
+      "notes": [
+        [
+          "Mission",
+          "Resume",
+          "current"
+        ],
+        [
+          "Owner",
+          "🐻",
+          "denied"
+        ],
+        [
+          "Source",
+          "R42",
+          "denied"
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Zero space",
+    "expected": "0 of 3 included",
+    "input": {
+      "budget": 0,
+      "notes": [
+        [
+          "Mission",
+          "Resume",
+          "current"
+        ],
+        [
+          "Owner",
+          "🐻",
+          "current"
+        ],
+        [
+          "Source",
+          "R42",
+          "current"
+        ]
+      ]
+    }
+  }
+]
