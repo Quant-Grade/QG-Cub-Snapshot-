@@ -2,7 +2,7 @@
 
 [Quant-Grade](https://github.com/Quant-Grade)  /  [Field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)  /  Context engineering
 
-Cub Snapshot turns selected project material into a bounded briefing. I wanted an incoming agent to see what the previous session actually read and where its evidence stopped.
+The owner of this sample brief is 🐻. One character costs four UTF-8 bytes. Cub Snapshot has to decide what fits in the next agent’s briefing and leave a record of everything it skipped.
 
 [**Download the offline demo**](https://raw.githubusercontent.com/Quant-Grade/QG-Cub-Snapshot-/main/demo.html) · [Project ZIP](https://github.com/Quant-Grade/QG-Cub-Snapshot-/archive/refs/heads/main.zip) · [Engineering notes](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/cub-snapshot.md)
 
@@ -10,11 +10,9 @@ Cub Snapshot turns selected project material into a bounded briefing. I wanted a
 
 A filename in an inventory can mean the document was examined, was only referenced or could not be read. A valid output receipt cannot resolve those differences after the fact.
 
-![Inventory → Review → Budget → Receipt. File listed. Outside budget. Record the omission.](docs/decision.svg)
+![Seven bytes for the mission, five for the owner and four for the source fill the budget. At 15 bytes the source is omitted.](docs/decision.svg)
 
-**Briefing tools · byte-budget exercise.** The design notes describe the wider project. The public exercise isolates one behavior with sample data. Operational inputs and the wider implementation stay private.
-
-Cub Snapshot turns selected project folders into a compact Markdown briefing. A reader gets the entry points, reviewed descriptions and a record of what the scan covered. The scarce resource is attention. An old explanation that sounds certain can cost more than an honest blank.
+The public packer counts the newline after each note. “Resume” takes seven bytes with its newline, the bear takes five and “R42” takes four. A 15-byte limit leaves only three for that last note. The original scanner and source folders remain private.
 
 ## From reviewed note to current briefing
 
@@ -39,9 +37,9 @@ A matching report and receipt establish that those output files agree. They cann
 
 A briefing could list ten files, read eight and quietly skip the two that matter. The finalizer records a status for each source. A document read completely in chunks can count as covered. A reference alone, a corrupt file or a denied read each gets a distinct status. The person relying on the briefing can then see exactly which part of the original question remains open.
 
-## Try the public edition
+## Remove a single byte
 
-Save [demo.html](demo.html) with **Download raw file** and open it locally. The browser compares 6 synthetic scenarios evaluated by the [Python model](demo.py). Use **Inspect the sample input** to see the values behind each decision.
+Save [demo.html](demo.html) with **Download raw file** and open it locally. Choose **Inspect the sample input** to compare the saved cases with the [Python exercise](demo.py).
 
 ![Full brief — 3 of 3 included](art/first.svg)
 
@@ -60,7 +58,7 @@ Give the same briefing a smaller budget. A bear emoji takes four bytes in UTF-8.
 
 Only the UTF-8 bytes of accepted lines and their newline characters count toward this sample budget. The report itself sits outside the budget.
 
-**Look closer.** Remove one byte from the allowance. Then restore the space and mark the source stale. Two shorter briefings can have very different causes.
+Compare **One byte short** and **Stale revision**. Two shorter briefings can have very different causes.
 
 ### Run locally
 
